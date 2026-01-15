@@ -1,0 +1,35 @@
+.container{
+
+    display: flex;
+    background-color: rgb(229, 195, 229);
+    gap: 10px;
+    flex-wrap:wrap;
+    justify-content: space-evenly;
+    
+}
+.hijabs{
+    background-color: rgb(179, 112, 179);
+padding: 10px;
+border: 10px solid purple;
+border-radius: 50px;
+color: rgb(75, 6, 75);
+font-size: 12px;
+font-weight: bold;
+text-align: center;
+}
+img{
+    border: 1px solid rgb(98, 15, 72);
+    border-radius: 50px;
+}
+button{
+    border: none;
+    background-color: rgb(112, 15, 112);
+    color: aliceblue;
+    width: 100px;
+    height: 20px;
+ }
+ button:hover{
+    background-color: rgb(157, 94, 157);
+    color:purple;
+    font-weight: bold;
+ }
